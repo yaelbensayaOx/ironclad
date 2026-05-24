@@ -1,0 +1,11 @@
+[requires]
+openssl/1.1.1t
+boost/1.79.0
+zlib/1.2.11
+fmt/9.1.0
+spdlog/1.11.0
+
+[generators]
+cmake
+CMakeDeps
+CMakeToolchain
